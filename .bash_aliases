@@ -1,0 +1,7 @@
+alias xcp='xclip -in -sel c'
+alias open='xdg-open'
+alias tn='tmux new -s main'
+alias ta='tmux attach'
+alias tx='pkill -USR1 tmux'
+alias cls='clear'
+alias rdp='xfreerdp3 /smart-sizing /f'

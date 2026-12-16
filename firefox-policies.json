@@ -1,0 +1,10 @@
+{
+    "policies": {
+        "Preferences": {
+            "extensions.activeThemeID": {
+                "Value": "firefox-compact-dark@mozilla.org",
+                "Status": "default"
+            }
+        }
+    }
+}

@@ -1,0 +1,8 @@
+# secrets — never commit
+*key*
+*pass*.txt
+*.crt
+*.pem
+licence_keys*
+IvacyOpenVPN-Configs/
+nohup.out

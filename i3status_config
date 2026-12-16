@@ -1,0 +1,45 @@
+general {
+    colors = true
+    interval = 1
+    output_format = i3bar
+    color_good = "#229922"
+    color_degraded = "#8c7f22"
+    color_bad = "#bb2222"
+}
+
+order += "net_iplist"
+order += "net_rate"
+order += "sysdata"
+order += "diskdata"
+order += "clock"
+
+sysdata {
+    thresholds = [(0, "good"), (60, "degraded"), (80, "bad")]
+    format = " [\?color=cpu_used_percent CPU: [\?min_length=5 {cpu_used_percent:.1f}%]], [\?color=mem_used_percent Mem: [\?min_length=4 {mem_used:.1f}]/{mem_total:.1f} {mem_total_unit} ]"
+    cpus = []
+    cache_timeout = 1
+}
+
+net_iplist {
+    format = " {format_iface} "
+    format_iface = "{iface}: {ip4}"
+    iface_blacklist = ["lo"]
+    remove_empty = True
+}
+
+net_rate {
+    format = " ↓ {down} ↑ {up} "
+    format_value = "[\?min_length=10 {value:.1f} {unit}]"
+    precision = 0
+    format_no_connection = ""
+}
+
+clock {
+    format = " [\?color=#56b3d9 {Europe/Paris}] "
+    format_time = "%d/%m/%y %H:%M"
+}
+
+diskdata {
+    disk = "/"
+    format = " Disk: {free} GB "
+}
