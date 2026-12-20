@@ -38,6 +38,7 @@ bindsym $mod+Shift+Return exec mate-terminal
 # take screenshot (flameshot: editor opens after capture; gui = interactive region)
 bindsym $mod+o exec flameshot full
 bindsym $mod+p exec flameshot gui
+bindsym Print exec flameshot gui
 bindsym $mod+i exec flameshot screen
 
 # kill focused window
