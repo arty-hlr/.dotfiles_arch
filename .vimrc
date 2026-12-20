@@ -78,7 +78,7 @@ let vim_markdown_preview_use_xdg_open=1
 
 " coc.nvim — LSP diagnostics, completion, go-to-definition
 " Extensions auto-install on first launch; add more with :CocInstall <name>
-let g:coc_global_extensions = ['coc-pyright', 'coc-sh', 'coc-json', 'coc-clangd', 'coc-rust-analyzer']
+let g:coc_global_extensions = ['coc-pyright', 'coc-sh', 'coc-json', 'coc-clangd', 'coc-rust-analyzer', 'coc-yaml', 'coc-json']
 set nobackup
 set nowritebackup
 set updatetime=300
@@ -105,3 +105,8 @@ nmap <silent> gy <Plug>(coc-type-definition)
 nmap <silent> gi <Plug>(coc-implementation)
 nmap <silent> gr <Plug>(coc-references)
 nmap <leader>rn <Plug>(coc-rename)
+
+" highlight colors
+highlight CocFloating ctermbg=Black
+highlight CocMenuSel ctermbg=DarkBlue
+highlight CocMenuSel ctermfg=Green

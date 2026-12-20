@@ -91,7 +91,7 @@ then
     curl -fLo $HOME/.vim/autoload/plug.vim --create-dirs https://raw.githubusercontent.com/junegunn/vim-plug/master/plug.vim
     vim +PlugInstall +qall
     # pre-install coc extensions (otherwise they install on first vim launch)
-    vim +"CocInstall -sync coc-pyright coc-sh coc-json coc-clangd coc-rust-analyzer" +qall >/dev/null 2>&1 \
+    vim +"CocInstall -sync coc-pyright coc-sh coc-json coc-clangd coc-rust-analyzer coc-yaml coc-json" +qall >/dev/null 2>&1 \
         || echo "WARNING: coc extension pre-install failed — they will install on first vim launch"
     # .tmux.conf
     [ -d $HOME/.tmux/plugins/tpm ] || git clone https://github.com/tmux-plugins/tpm $HOME/.tmux/plugins/tpm
