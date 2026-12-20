@@ -1,3 +1,113 @@
-set editing-mode vi
-set keymap vi-command
 set completion-ignore-case on
+
+set editing-mode vi
+
+set keymap vi-command
+# go into insert mode, re run last command with !! and press enter
+".": "i!!\r"
+
+# delete rest of the line (vi "D" behavior)
+"D": kill-line
+# change line -> delete then go in insert mode
+"C":  "Da"
+"dw": kill-word
+"dd": kill-whole-line
+"db": backward-kill-word
+# delete and change line
+"cc": "ddi"
+# change word
+"cw": "dwi"
+# change backward word
+"cb": "dbi"
+# vi equivalent of delete all word i.e delete the current word entirely
+"daw": "lbdW"
+"yaw": "lbyW"
+
+# change all word, delete and edit the current word
+"caw": "lbcW"
+
+# delete inner word (word under the cursor without the surrounding whitespaces)
+"diw": "lbdw"
+# yank inner word
+"yiw": "lbyw"
+# change inner word
+"ciw": "lbcw"
+
+# delete around double quoted string -> delete the text in double quoted strings and the quotes themselves
+# F search backward for a double quote, then delete till first forward search of double quotes
+"da\"": "lF\"df\""
+
+# delete inside double quoted string -> delete the text inside the double quoted strings but not the quotes
+"di\"": "lF\"lmtf\"d`t"
+# change inside double quoted string basically delete inside double quoted string and go in insert mode
+"ci\"": "di\"i"
+
+# change around double quoted string
+"ca\"": "da\"i"
+
+# delete around single quoted string
+"da'": "lF'df'"
+"di'": "lF'lmtf'd`t"
+"ci'": "di'i"
+"ca'": "da'i"
+
+# delete around tilde
+"da`": "lF\`df\`"
+"di`": "lF\`lmtf\`d`t"
+"ci`": "di`i"
+"ca`": "da`i"
+
+# delete around parenthesis
+"da(": "lF(df)"
+"di(": "lF(lmtf)d`t"
+"ci(": "di(i"
+"ca(": "da(i"
+"da)": "lF(df)"
+"di)": "lF(lmtf)d`t"
+"ci)": "di(i"
+"ca)": "da(i"
+
+# delete around curly
+"da{": "lF{df}"
+"di{": "lF{lmtf}d`t"
+"ci{": "di{i"
+"ca{": "da{i"
+"da}": "lF{df}"
+"di}": "lF{lmtf}d`t"
+"ci}": "di}i"
+"ca}": "da}i"
+
+# delete around square brackets
+"da[": "lF[df]"
+"di[": "lF[lmtf]d`t"
+"ci[": "di[i"
+"ca[": "da[i"
+"da]": "lF[df]"
+"di]": "lF[lmtf]d`t"
+"ci]": "di]i"
+"ca]": "da]i"
+
+# delete around angled brackets
+"da<": "lF<df>"
+"di<": "lF<lmtf>d`t"
+"ci<": "di<i"
+"ca<": "da<i"
+"da>": "lF<df>"
+"di>": "lF<lmtf>d`t"
+"ci>": "di>i"
+"ca>": "da>i"
+
+# delete around forward slash
+"da/": "lF/df/"
+"di/": "lF/lmtf/d`t"
+"ci/": "di/i"
+"ca/": "da/i"
+
+# delete around colon
+"da:": "lF:df:"
+"di:": "lF:lmtf:d`t"
+"ci:": "di:i"
+"ca:": "da:i"
+
+"gg": beginning-of-history
+"G" : end-of-history
