@@ -110,3 +110,5 @@ nmap <leader>rn <Plug>(coc-rename)
 highlight CocFloating ctermbg=Black
 highlight CocMenuSel ctermbg=DarkBlue
 highlight CocMenuSel ctermfg=Green
+highlight SignColumn ctermbg=Black
+highlight CocInlayHint ctermbg=Black
