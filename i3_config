@@ -58,7 +58,8 @@ bindsym Mod4+c exec copyq menu
 bindsym Mod4+b exec firefox
 bindsym Mod4+s exec slack
 bindsym Mod4+i exec mate-terminal -e "ranger"
-bindsym Mod4+o exec nemo
+bindsym Mod4+n exec nemo
+bindsym Mod4+o exec obsidian
 
 # # start/stop VPN
 # bindsym $mod+7 exec "sudo -A vpn-on"
