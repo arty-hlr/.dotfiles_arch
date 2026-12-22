@@ -60,6 +60,7 @@ bindsym Mod4+s exec slack
 bindsym Mod4+i exec mate-terminal -e "ranger"
 bindsym Mod4+n exec nemo
 bindsym Mod4+o exec obsidian
+bindsym Mod4+period exec --no-startup-id rofimoji --selector rofi --use-icons --hidden-descriptions --selector-args='-theme ~/.dotfiles/rofimoji-grid.rasi'
 
 # # start/stop VPN
 # bindsym $mod+7 exec "sudo -A vpn-on"

@@ -1,0 +1,85 @@
+configuration {
+    show-icons: true;
+    font: "mono 10";
+}
+
+* {
+    background-color: #1d1f21f2;
+    foreground: #eeeeee;
+    normal-background: transparent;
+    normal-foreground: #eeeeee;
+    alternate-normal-background: transparent;
+    alternate-normal-foreground: #eeeeee;
+    selected-normal-background: #4a6fa5;
+    selected-normal-foreground: #ffffff;
+    active-background: transparent;
+    active-foreground: #eeeeee;
+    selected-active-background: #4a6fa5;
+    selected-active-foreground: #ffffff;
+    urgent-background: transparent;
+    urgent-foreground: #ff6b6b;
+    selected-urgent-background: #ff6b6b;
+    selected-urgent-foreground: #ffffff;
+}
+
+window {
+    width: 440px;
+    location: center;
+    padding: 6px;
+    border: 1px;
+    border-color: #555555;
+    background-color: #1d1f21f2;
+}
+
+mainbox {
+    padding: 0;
+}
+
+inputbar {
+    padding: 4px;
+    spacing: 4px;
+    background-color: transparent;
+}
+
+entry {
+    placeholder: "Search emoji";
+}
+
+listview {
+    columns: 9;
+    lines: 5;
+    layout: vertical;
+    flow: horizontal;
+    fixed-height: true;
+    fixed-columns: true;
+    dynamic: true;
+    cycle: true;
+    spacing: 4px;
+    scrollbar: false;
+    padding: 4px;
+    background-color: transparent;
+}
+
+element {
+    orientation: vertical;
+    padding: 2px;
+    spacing: 0;
+}
+
+element normal.normal {
+    background-color: transparent;
+    text-color: #eeeeee;
+}
+
+element selected.normal {
+    background-color: #4a6fa5;
+    text-color: #ffffff;
+}
+
+element-icon {
+    size: 32px;
+}
+
+element-text {
+    enabled: false;
+}

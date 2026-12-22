@@ -66,7 +66,7 @@ fi
 # STAGE 3 — everything else (run from within the i3 session). No reboot needed.
 if [[ $stage == 3 ]]
 then
-    sudo pacman --noconfirm -S openbsd-netcat net-tools wget imagemagick gimp tmux ranger cmake gparted htop bc mlocate uv freerdp nodejs npm rustup xclip flameshot copyq firefox nemo feh tree ufw tigervnc rsync dnsutils obsidian unzip
+    sudo pacman --noconfirm -S openbsd-netcat net-tools wget imagemagick gimp tmux ranger cmake gparted htop bc mlocate uv freerdp nodejs npm rustup xclip flameshot copyq firefox nemo feh tree ufw tigervnc rsync dnsutils obsidian unzip rofi rofimoji noto-fonts-emoji xdotool
     # one-time stable toolchain (rustup installs nothing by default)
     rustup default stable >/dev/null 2>&1 || echo "WARNING: rustup default stable failed — run it manually"
     # yay is AUR-only on Arch: bootstrap it from the AUR with makepkg
